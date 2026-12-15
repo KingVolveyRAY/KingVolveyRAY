@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="50" viewBox="0 0 380 50" role="img" aria-label="Hi, I'm Rayhan.">
+  <style>
+    @keyframes type { from { width: 0 } to { width: 224px } }
+    @media (prefers-reduced-motion: no-preference) {
+      #line { animation: type 1.6s steps(15) both }
+    }
+  </style>
+  <rect width="380" height="50" rx="10" fill="#062338"/>
+  <clipPath id="mask"><rect id="line" width="224" height="50"/></clipPath>
+  <g font-family="monospace" font-size="24" font-weight="bold">
+    <text x="42" y="33" fill="#ff902c">&gt;</text>
+    <g transform="translate(76)" clip-path="url(#mask)">
+      <text y="33" fill="#59ebc1" textLength="220" lengthAdjust="spacingAndGlyphs">Hi, I'm Rayhan.</text>
+    </g>
+    <text x="300" y="33" fill="#ff902c">_</text>
+  </g>
+</svg>

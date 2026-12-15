@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="34" viewBox="0 0 164 34">
+  <rect width="164" height="34" rx="17" fill="#062338"/>
+  <circle cx="18" cy="17" r="5" fill="#ff922f"/>
+  <text x="32" y="22" font-family="sans-serif" font-size="14" font-weight="bold" fill="#59ebc1">Visit portfolio</text>
+  <path d="M136 22l10-10m-9 0h9v9" fill="none" stroke="#59ebc1" stroke-width="2"/>
+</svg>
